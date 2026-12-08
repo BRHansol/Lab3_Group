@@ -1,1 +1,1 @@
-Author: นายบุญปวีณ เรืองไพศาล My personal quote: Be not afraid of growing slowly; be afraid only of standing still. Don't wait for something outside of yourself to make your dream comes true. I am responsible for: FizzBuzz Semester 2/2569
+Author: นายบุญปวีณ เรืองไพศาล My personal quote: Be not afraid of growing slowly; be afraid only of standing still. Don't wait for something outside of yourself to make your dream comes true. I am responsible for: Fizz Semester 2/2569
