@@ -1,0 +1,1 @@
+Author: นายณัฏชัย ผลดี My personal quote: No matter how much you mess up today, at least you're gaining experience. That's always better than being too scared to start. Don't wait for something outside of yourself to make your dream comes true. I am responsible for: Buzz Semester 2/2569
