@@ -1,3 +1,5 @@
+package test;
+import main.FizzRule;
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 
