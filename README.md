@@ -56,7 +56,7 @@ Lab3_Group/
 | --- | --- | --- | --- | --- |
 | นายบุญปวีณ เรืองไพศาล | 673380588-4 | `BRHansol` | `Boonyapaween_5884` | **Fizz** (`FizzRule.java`, `FizzRuleTest.java`) |
 | นายณัฏฐชัย ผลดี | 673380581-8 | `PKAcademy-Sleep` | `Nuttachai_5818` | **Buzz** (`BuzzRule.java`, `BuzzRuleTest.java`) |
-| นางสาวพิชยา สิทธิพันธ์ | 673380596-5 | `pitchayasitthipan` | `Pitchaya_5965` | **FizzBuzz และ main** (`FizzBuzzRule.java`, `FizzBuzzRule.java`) |
+| นางสาวพิชยา สิทธิพันธ์ | 673380596-5 | `pitchayasitthipan` | `Pitchaya_5965` | **FizzBuzz** (`FizzBuzzRule.java`, `FizzBuzzRule.java`) |
 | **สมาชิกทุกคน** | - | - | `main` | เก็บโค้ดรวมฉบับสมบูรณ์ที่ผ่านการทดสอบแล้ว |
 
 ---
