@@ -12,7 +12,7 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | 1 | นายณัฏฐชัย ผลดี | 673380581-8 | [@PKAcademy-Sleep](https://github.com/PKAcademy-Sleep) | `Nuttachai_5818` | **เงื่อนไข `Buzz` (หาร 5 ลงตัว)**<br>• เขียน Unit Test (`BuzzRuleTest.java`) และ Logic (`BuzzRule.java`) สำหรับกรณีตัวเลขหาร 5 ลงตัว<br>• จัดทำโครงสร้างเอกสาร `TeamWorkflow.md` |
 | 2 | *[รอสมาชิกคนที่ 2 กรอกชื่อ - นามสกุล]* | *[รหัสนักศึกษา]* | *[@GitHub_Username]* | *[ชื่อ Branch]* | **เงื่อนไข `Fizz` (หาร 3 ลงตัว)**<br>• เขียน Unit Test (`FizzRuleTest.java`) และ Logic (`FizzRule.java`) สำหรับกรณีตัวเลขหาร 3 ลงตัว<br>• *[ระบุหน้าที่เพิ่มเติม]* |
-| 3 | *[รอสมาชิกคนที่ 3 กรอกชื่อ - นามสกุล]* | *[รหัสนักศึกษา]* | *[@GitHub_Username]* | *[ชื่อ Branch]* | **เงื่อนไข `FizzBuzz` (หาร 3 และ 5 ลงตัว) & Main Integration**<br>• เขียน Unit Test และ Logic สำหรับกรณีหารทั้ง 3 และ 5 ลงตัว รวมถึงการรวมผลลัพธ์<br>• *[ระบุหน้าที่เพิ่มเติม]* |
+| 3 | นางสาวพิชยา สิทธิพันธ์ | 673380596-5 | [@pitchayasitthipan](https://github.com/pitchayasitthipan)| `Pitchaya_5965` | **เงื่อนไข `FizzBuzz` (หาร 3 และ 5 ลงตัว) & Main Integration**<br>• เขียน Unit Test และ Logic สำหรับกรณีหารทั้ง 3 และ 5 ลงตัว |
 
 ---
 
