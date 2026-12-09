@@ -56,7 +56,11 @@ Lab3_Group/
 | --- | --- | --- | --- | --- |
 | นายบุญปวีณ เรืองไพศาล | 673380588-4 | `BRHansol` | `Boonyapaween_5884` | **Fizz** (`FizzRule.java`, `FizzRuleTest.java`) |
 | นายณัฏฐชัย ผลดี | 673380581-8 | `PKAcademy-Sleep` | `Nuttachai_5818` | **Buzz** (`BuzzRule.java`, `BuzzRuleTest.java`) |
+<<<<<<< HEAD
+| นางสาวพิชยา สิทธิพันธ์ | 673380596-5 | `pitchayasitthipan` | `Pitchaya_5965` | **FizzBuzz และ main** (`FizzBuzzRule.java`, `FizzBuzzRuleTest.java`) |
+=======
 | นางสาวพิชยา สิทธิพันธ์ | 673380596-5 | `pitchayasitthipan` | `Pitchaya_5965` | **FizzBuzz และ main** (`FizzBuzzRule.java`, `FizzBuzzRule.java`) |
+>>>>>>> 28f785f710c94b14626981368a712b80a4872405
 | **สมาชิกทุกคน** | - | - | `main` | เก็บโค้ดรวมฉบับสมบูรณ์ที่ผ่านการทดสอบแล้ว |
 
 ---
@@ -70,5 +74,11 @@ Lab3_Group/
 * **Refactor:** ปรับปรุงโค้ดให้สะอาดและอ่านง่ายขึ้น โดยยังคงผลการทดสอบให้ผ่าน 100%
 
 2. **การแก้ไข Conflict:**
+<<<<<<< HEAD
+หากเกิด **Merge Conflict** (เช่น ใน `About_Author.md` หรือ `FizzBuzzRule.java`) สมาชิกจะร่วมกันตรวจสอบและรวมโค้ดของทุกคนให้ครบถ้วนพร้อมรัน JUnit Test ยืนยันก่อน Commit
+
+---
+=======
 หากเกิด **Merge Conflict** (เช่น ใน `About_Author.md` หรือ `FizzBuzz.java`) สมาชิกจะร่วมกันตรวจสอบและรวมโค้ดของทุกคนให้ครบถ้วนพร้อมรัน JUnit Test ยืนยันก่อน Commit ปิดงาน
 
+>>>>>>> 28f785f710c94b14626981368a712b80a4872405
