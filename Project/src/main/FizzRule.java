@@ -1,3 +1,4 @@
+
 public class FizzRule {
     public static String apply(int n) {
         if (n % 3 == 0) {
